@@ -9,6 +9,7 @@ Definir l'usuari global per Git
     git config --global push.default simple
 
 Per veure la configuració:
+
     git config --list
 
 
