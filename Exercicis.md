@@ -2,34 +2,38 @@
 
 Es tracta de crear un cronòmetre en Java, PHP i JavaScript. L'heu d'implementar en una classe Cronometre amb els mètodes start, stop, pause, resume, reset i kill.
 
+Podeu començar fent un cronòmetre senzill només amb start i stop, i després aneu afegint funcionalitats. El codi final té molts condicionals per les diferents combinacions de crides que hi pot haver i que cal verificar que siguin possibles.
+
 **Cal expressar el temps en minuts, segons i milèsimes de segon.**
 
 Cal comptar el temps a cronometrar i el temps total que ha estat el cronòmetre engegat (incloent les pauses).
 
-El mètode **start** ha de engegar el cronòmetre i començar a comptar.
+El mètode **start** ha de engegar el cronòmetre i començar a comptar (si ja està comptant cal avisar i no fer res).
 
-El mètode **stop** ha d'aturar el cronòmetre i mostrar el temps de la darrera pausa (si hi és i el temps total cronometrat)
+El mètode **stop** ha d'aturar el cronòmetre i mostrar el temps de la darrera pausa (si hi és) i el temps total cronometrat. Si no està engegat ha d'avisar.
 
-El mètode **pause** ha de mostrar el temps acumulat i el temps des de el darrer resume.
+El mètode **pause** ha de mostrar el temps acumulat i el temps des de el darrer resume. Cal comprovar que el conòmetre estigui engegat.
 
-El mètode **resume** ha de seguir comptant després d'una pausa
+El mètode **resume** ha de seguir comptant després d'una pausa. Cal verificar que estigui en pausa.
 
-El mètode **reset** ha de posar tots els valors a zero, igual que al crear el cronòmetre.
+El mètode **reset** ha de posar tots els valors a zero, igual que al crear el cronòmetre. Cal verificar que estigui aturat.
 
-El mètode **kill** ha de mostrar el temps total que ha estat funcionant el cronòmetre.
+El mètode **kill** ha de mostrar el temps total que ha estat funcionant el cronòmetre. Cal verificar que estigui aturat.
 
-El mètode **start** només es pot cridar un cop. Si es torna a cridar cal informat que ja està engegat.
+El mètode **start** només es pot cridar si està aturat. Si es torna a cridar cal informat que ja està engegat.
 
 El mètode **resume** no es pot fer servir si abans no s'ha cridat a pause.
 
 El mètode **pause** no es pot fer servir si ja està pausat.
 
-El mètode **stop** no es pot fer servir amb el conòmetre aturat, cal informar.
+El mètode **stop** no es pot fer servir amb el cronòmetre aturat, cal informar.
 
 Els mètodes **kill** i **reset** només es poden cridar amb el cronòmetre aturat.
 
 
 Per descomptat podeu afegir qualsevol modificació que us sembli interessant.
+
+
 
 Els mètodes d'interès per programar aquest cronòmetre sòn:
 
