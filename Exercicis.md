@@ -2,7 +2,7 @@
 
 Es tracta de crear un cronòmetre en Java, PHP i JavaScript. L'heu d'implementar en una classe Cronometre amb els mètodes start, stop, pause, resume, reset i kill.
 
-**Cal expressar el temps en minuts, segons i centèsimes de segon.**
+**Cal expressar el temps en minuts, segons i milèsimes de segon.**
 
 Cal comptar el temps a cronometrar i el temps total que ha estat el cronòmetre engegat (incloent les pauses).
 
