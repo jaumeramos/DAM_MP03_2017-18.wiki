@@ -33,6 +33,90 @@ Els mètodes **kill** i **reset** només es poden cridar amb el cronòmetre atur
 
 Per descomptat podeu afegir qualsevol modificació que us sembli interessant.
 
+Per si us serveix d'ajuda us poso un exemple de funcionament amb el resultat esperat.
+
+    public static void main(String[] args) {
+        Cronometre c1 = new Cronometre();
+
+        c1.start();
+        c1.start();
+        sleep(200);
+        c1.pause();
+        c1.pause();
+        sleep(200);
+        c1.resume();
+        c1.resume();
+        sleep(200);
+        c1.show();
+        sleep(200);
+        c1.kill();
+        c1.stop();
+        c1.kill();
+
+        c1.reset();
+        sleep(200);
+        c1.pause();
+        sleep(200);
+        c1.start();
+        c1.pause();
+        sleep(200);
+        c1.resume();
+        c1.stop();
+        c1.kill();
+    }
+
+Que hauria d'obtenir la següent sortida:
+
+    Start
+    Start
+    Crono ja engegat
+    Pause
+    Temps parcial: 
+    200 mil·lèsimes 
+    Pause
+    Crono ja pausat
+    Resume
+    Resume
+    Crono no pausat
+    Show
+    Temps parcial: 
+    200 mil·lèsimes 
+    Temps cronometrat: 
+    400 mil·lèsimes 
+    Kill
+    Crono no aturat
+    Stop
+    Temps parcial: 
+    400 mil·lèsimes 
+    Temps cronometrat: 
+    600 mil·lèsimes 
+    Temps Engegat: 
+    800 mil·lèsimes 
+    Kill
+    Temps amb el crono actiu: 
+    800 mil·lèsimes 
+    Reset
+    Pause
+    Crono no iniciat
+    Start
+    Pause
+    Temps parcial: 
+    0 mil·lèsimes 
+    Resume
+    Stop
+    Temps parcial: 
+    0 mil·lèsimes 
+    Temps cronometrat: 
+    0 mil·lèsimes 
+    Temps Engegat: 
+    200 mil·lèsimes 
+    Kill
+    Temps amb el crono actiu: 
+    1 segons 401 mil·lèsimes 
+    BUILD SUCCESSFUL (total time: 1 second)
+
+
+
 
 
 Els mètodes d'interès per programar aquest cronòmetre sòn:
@@ -50,7 +134,13 @@ Per pausar la execució i poder provar el funcionament podem fer servir:
 
 `Thread.sleep(4000); // Milisegons`
 
-Aquest mètode llença la excepció InterruptedException que haureu de capturar en un bloc try/cath.
+Aquest mètode llença la excepció InterruptedException que haureu de capturar en un bloc try/cath com per exemple:
+
+       try {
+            Thread.sleep(temps);
+        } catch (InterruptedException e) {
+            System.out.println("WTF!!!!");
+        }
 
 
 ## PHP:
