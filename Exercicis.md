@@ -10,9 +10,9 @@ El mètode **start** ha de engegar el cronòmetre i començar a comptar.
 
 El mètode **stop** ha d'aturar el cronòmetre i mostrar el temps de la darrera pausa (si hi és i el temps total cronometrat)
 
-El mètode **pause** ha de mostrar el temps des del començament o la darrera pausa. 
+El mètode **pause** ha de mostrar el temps acumulat i el temps des de el darrer resume.
 
-El mètode **resume** ha de mostrar el temps acumulat des de la darrera pausa o l'inici/reset del cronòmetre.
+El mètode **resume** ha de seguir comptant després d'una pausa
 
 El mètode **reset** ha de posar tots els valors a zero, igual que al crear el cronòmetre.
 
@@ -21,6 +21,8 @@ El mètode **kill** ha de mostrar el temps total que ha estat funcionant el cron
 El mètode **start** només es pot cridar un cop. Si es torna a cridar cal informat que ja està engegat.
 
 El mètode **resume** no es pot fer servir si abans no s'ha cridat a pause.
+
+El mètode **pause** no es pot fer servir si ja està pausat.
 
 El mètode **stop** no es pot fer servir amb el conòmetre aturat, cal informar.
 
