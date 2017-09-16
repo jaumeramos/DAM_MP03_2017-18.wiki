@@ -24,7 +24,7 @@ A Ubuntu podem afegir Node (versió 6) amb aquestes comandes (afegeixen un repos
     curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
     sudo apt-get install -y nodejs
 
-Si volem les darreres funcionalitats de Node hem d'instal·lar la versió 8, encara en desenvolupament.
+Si volem les darreres funcionalitats de Node hem d'instal·lar la versió 8, encara en desenvolupament. Aquesta versió permet provar funcionalitats de EcmaScript 7.
 
     curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
     sudo apt-get install -y nodejs
