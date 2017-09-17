@@ -4,6 +4,17 @@
 
 En aquesta Wiki es poden documentar els continguts del mòdul de programació de DAM el curs 2017-18.
 
-[Activitats proposades](https://github.com/jaumeramos/DAM_MP03_2017-18/wiki/Activitats)
+* [Diari de classe](https://github.com/jaumeramos/DAM_MP03_2017-18/wiki/Diari-de-classe)
 
-[Problemes de ProgramaMe](https://github.com/jaumeramos/DAM_MP03_2017-18/wiki/ProgramaMe)
+* [Activitats proposades](https://github.com/jaumeramos/DAM_MP03_2017-18/wiki/Activitats)
+
+    * [Activitat A1](https://github.com/jaumeramos/DAM_MP03_2017-18/wiki/Activitat-1)
+
+* [Problemes de ProgramaMe](https://github.com/jaumeramos/DAM_MP03_2017-18/wiki/ProgramaMe)
+
+* [Llibres i altres documents](https://github.com/jaumeramos/DAM_MP03_2017-18/wiki/Documentaci%C3%B3-Complementaria)
+
+* Guies i exemples 
+
+    * [Breu manual de GitHub](https://github.com/jaumeramos/DAM_MP03_2017-18/wiki/GitHub)
+    * [Instal·lació dels entorns de treball](https://github.com/jaumeramos/DAM_MP03_2017-18/wiki/Instal%C2%B7laci%C3%B3-de-l'entorn)
