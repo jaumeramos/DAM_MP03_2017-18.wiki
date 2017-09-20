@@ -18,7 +18,7 @@ Per fer-ho tots iguals farem servir aquesta notació de punts:
 
 ![Punts](https://i.imgur.com/z6an9el.png)
 
-* Creeu una classe punt amb un constructor a partir dels dos punts de la diagonal principal del rectangle (la que va de P1 a P3) i amb els següents mètodes:
+* Creeu una classe rectangle amb un constructor a partir dels dos punts de la diagonal principal del rectangle (la que va de P1 a P3) i amb els següents mètodes:
 
     * perimetre: Torna el perímetre del rectangle.
 
