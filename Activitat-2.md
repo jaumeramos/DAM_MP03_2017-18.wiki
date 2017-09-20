@@ -16,7 +16,7 @@ A partir de l’exercici de programaMe sobre el perímetre d’un rectangle feu 
 
 Per fer-ho tots iguals farem servir aquesta notació de punts:
 
-![Punts](https://imgur.com/a/LRkCB)
+![Punts](https://i.imgur.com/z6an9el.png)
 
 * Creeu una classe punt amb un constructor a partir dels dos punts de la diagonal principal del rectangle (la que va de P1 a P3) i amb els següents mètodes:
 
