@@ -10,6 +10,8 @@ En aquesta Wiki es poden documentar els continguts del mòdul de programació de
 
     * [Activitat A1](https://github.com/jaumeramos/DAM_MP03_2017-18/wiki/Activitat-1)
 
+    * [Activitat A2](https://github.com/jaumeramos/DAM_MP03_2017-18/wiki/Activitat-2)
+
 * [Problemes de ProgramaMe](https://github.com/jaumeramos/DAM_MP03_2017-18/wiki/ProgramaMe)
 
 * [Llibres i altres documents](https://github.com/jaumeramos/DAM_MP03_2017-18/wiki/Documentaci%C3%B3-Complementaria)
