@@ -1,4 +1,4 @@
-# Activitat A3
+# Activitat 3
 
 Heu treballat amb rectangles i circumferències.
 
