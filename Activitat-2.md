@@ -1,4 +1,4 @@
-# Activitat 2: Rectangles i polígons.
+# Activitat 2: Rectangles, polígons i circumferència.
 
 
 A partir de l’exercici de programaMe sobre el perímetre d’un rectangle feu les següents tasques de forma Orientada a Objectes (definint diferents classes).
@@ -31,3 +31,6 @@ Si voleu repassar una mica la trigonometria podeu afegir dos mètodes que calcul
 Quan tingueu l’activitat feta afegiu dos constructors diferents, un en que la relació Rectangle-punt sigui Agregació i un altre que sigui Composició.
 
 A partir d’aquesta classe feu una classe polígon per representar un polígon tancat. Cal emmagatzemar la llista de punts fins el darrer punt, que ha de ser el mateix que el primer podeu fer servir un array. Heu de calcular el perímetre d’aquest polígon.
+
+Una circumferència es pot definir a partir del seu radi i el seu centre. Creeu una classe Circumferencia que tingui els metodes calcularArea i calcularPerimetre.
+Afegiu un nou mètode que indiqui si una circumferència és exterior, interior o secant a un altra circumferència.
