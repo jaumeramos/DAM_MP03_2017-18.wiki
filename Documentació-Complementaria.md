@@ -1,3 +1,7 @@
+# Documents IOC en pdf
+
+[Fonaments de Java](https://github.com/jaumeramos/DAM_MP03_2017-18/blob/master/MP03_UF4_java/DAM_MP03%20-%20Llenguatge%20Java.pdf)
+
 # Llibres
 
 - Thinking in Java (Castellà)
