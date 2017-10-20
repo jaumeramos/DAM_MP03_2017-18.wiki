@@ -39,8 +39,8 @@ Per cada nombre hem de mostrar el menor enter positiu tal que la suma dels seus 
 Aquest exercici es pot fer per força bruta, però en el cas de nombres grans pot tardar una eternitat en acabar. Cal cercar una forma més intel·ligent de resoldre'l per tal que acabi en un temps petit. Com a pista us puc dir que heu de fer servir les operacions divisió entera i residu.
 
 De manera que la nostra sortida ha de donar un nombre per cada entrada rebuda.
-Exemple d'entrada:    
 
+    Exemple d'entrada:    
     3
     10
     18
@@ -61,3 +61,29 @@ Alguns dels mètodes de String que podeu fer servir per resoldre el problema só
 
 
 https://www.aceptaelreto.com/problem/statement.php?id=233&cat=6
+
+
+## 2017/10/20
+
+### Quinto milenio
+
+Es tracta de trobar missatges ocults dins un text. Per exemple, dins el text "Segons uns ferits durant els atacs xenofobs a valencia, la policia no va fer res", podem trobar el el text "son uns fatxes" Per comparar el text ocult i el altre no hem de fer cas dels espais. Al text no hi haurà caràcters accentuats, i no hem de diferenciar majúscules de minúscules.
+
+S'entrarà el nombre de casos a analitzar, i per cada cas s'entrarà un text en pla i un text ocult. Es tracta de trobar si el text ocult està amagat dins el primer. Es mostrarà "SI"/"NO" segons si es troba.
+
+    Exemple d'entrada:    
+    4
+    ...dente ...somete ... de varios periodistas ...
+    te odio.
+    Teo dijo "si".
+    te odio.
+    Y adios, que ya viene el alba.
+    te odio.
+    Teo subio al podio.
+    te odio.
+
+    Exemple de sortida:
+    SI
+    SI
+    NO
+    SI
