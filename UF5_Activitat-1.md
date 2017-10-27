@@ -6,7 +6,7 @@ Es tracta de fer un estudi estadístic dels pobles de Catalunya fent us de difer
 
 Crear una classe Comarca per desar info de les comarques de catalunya. De cada comarca volem saber el seu codi, nom, el nombre de municipis que té, la seva superficie i el nombre total d'habitants.
 
-Començarem per llegir un fitxer anomenat "Comarques.txt" on trobarem codi i nom de comarca. Es tracta de desar aquesta informació en un vector, i mostrar-lo ordenat per codi o per nom de municipi invertit (Rasquera->areuqsaR)
+Començarem per llegir un fitxer anomenat "Comarques.txt" on trobarem codi i nom de comarca. Es tracta de desar aquesta informació en un vector on el índex sigui el codi de comarca, i mostrar-lo ordenat per codi o per nom de municipi invertit (Rasquera->areuqsaR)
 
 ### fase 2:
 
