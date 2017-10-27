@@ -1,4 +1,4 @@
-# Activitat 2: Rectangles, polígons i circumferència.
+# UF4_Activitat 2: Rectangles, polígons i circumferència.
 
 
 A partir de l’exercici de programaMe sobre el perímetre d’un rectangle feu les següents tasques de forma Orientada a Objectes (definint diferents classes).
