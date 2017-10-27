@@ -1,4 +1,4 @@
-# Activitat 1: Cronòmetres
+# UF4_Activitat 1: Cronòmetres
 
 Es tracta de crear un cronòmetre en Java, PHP i JavaScript. L'heu d'implementar en una classe Cronometre amb els mètodes start, stop, pause, resume, reset i kill.
 
