@@ -20,4 +20,18 @@ Al llegir els municipis cal actualitzar les dades de Comarca i Pais.
 
 A Pais cal definir un mètode per tornar el municipi amb més/menys habitants, amb mes/menys superficie i amb mes/menys densitat de població.
 
+### Fase 3:
+
+A cada municipi pot haver EMDs (Entitats Municipals Descentralitzades), dels quals volem saber el codiMunicipi al que pertanyen, el codiEMD que els identifica (compte, és un nombre prou gran) i el seu nom. Trobem tots els EMD en un fitxer anomenat "EMDs.txt".
+
+Refer l'aplicació anterior per tal de tenir una estructura de dades jeràrquica: A Pais tindrem una estructura amb totes les Comarques, a cada comarca tindrem una estructura amb tots els Municipis, i a cada municipi tindrem una estructura amb totes les EMDs.
+
+Amb les dades organitzades d'aquesta forma, refer els mètodes per calcular el municipi amb més/menys habitants, amb mes/menys superficie i amb mes/menys densitat de població.
+
+Afegir mètodes per mostrar la Comarca amb mes/menys habitants.
+
+Afegir mètodes per cercar un municipi per nom o per codiMunicipi.
+
+Afegir un mètode per mostrar el municipi que tingui més EMD.
+
 
