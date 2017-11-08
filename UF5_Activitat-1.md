@@ -35,3 +35,6 @@ Afegir mètodes per cercar un municipi per nom o per codiMunicipi.
 Afegir un mètode per mostrar el municipi que tingui més EMD.
 
 
+### Fase 5:
+
+Modificar les classes Comarca i Municipi per tal d'afegir constants de classe per poder fer les diferents comparacions requerides en l'anterior fase.
