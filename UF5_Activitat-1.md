@@ -38,3 +38,5 @@ Afegir un mètode per mostrar el municipi que tingui més EMD.
 ### Fase 5:
 
 Modificar les classes Comarca i Municipi per tal d'afegir constants de classe per poder fer les diferents comparacions requerides en l'anterior fase.
+
+Implementeu en totes dos classes una ordenació natural per nombre d'habitants.
